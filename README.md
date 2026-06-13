@@ -3,6 +3,9 @@
 A Python tool that analyzes economic indicators related to digital adoption 
 and AI readiness across countries, using the World Bank Open Data API.
 
+## 🌐 Live Demo
+Try the interactive web app: **[Open the live app ↗](https://global-ai-impact-analyzer-4mt8oczoddrtxfuupnkpu6.streamlit.app/)**
+
 ## Features
 - Fetches real-time economic data from World Bank API
 - Analyzes internet adoption, GDP per capita, and high-tech exports
